@@ -4,6 +4,7 @@
   import home from '@/assets/icons/home-icon.svg';
   import project from '@/assets/icons/project-icon.svg';
   import contact from '@/assets/icons/contact-icon.svg';
+  import Test from './pages/test.vue';
 
   const open = ref(false);
 </script>
@@ -35,6 +36,10 @@
         <router-link @click="open = false" to="/contact">
           <img :src="contact" alt="Contact" class="icons" />
           Contact
+        </router-link>
+        <router-link @click="open = false" to="/test">
+          <img :src="Test" alt="Contact" class="icons" />
+          Test
         </router-link>
       </div>
     </nav>
